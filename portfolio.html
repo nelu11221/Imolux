@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="ro"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofoliu | STRUCTURA Antreprenor General Modern</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+        :root {
+            --navy: #0F172A;
+            --accent-orange: #F97316;
+            --light-bg: #F8FAFC;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #F8FAFC;
+        }
+
+        .font-archivo {
+            font-family: 'Archivo', sans-serif;
+        }
+
+        .project-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .project-card:hover .project-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .filter-btn.active {
+            background-color: #F97316;
+            color: white;
+            border-color: #F97316;
+        }
+
+        .diagonal-bg {
+            clip-path: polygon(0 0, 100% 0, 100% 70%, 0% 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen bg-slate-50 text-slate-900 overflow-x-hidden" data-sd-id="1">
+        <!-- Navigation Component -->
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0F172A]/95 backdrop-blur-sm border-b border-white/10" style="view-transition-name:main-nav">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="font-archivo font-black text-white text-xl tracking-tight">STRUCTURA</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="text-white/70 hover:text-white text-sm transition-colors">Acasă</a>
+          <a href="portfolio.html" class="text-orange-500 font-bold text-sm">Portofoliu</a>
+          <a href="services.html" class="text-white/70 hover:text-white text-sm transition-colors">Servicii</a>
+          <a href="about.html" class="text-white/70 hover:text-white text-sm transition-colors">Despre noi</a>
+          <a href="contact.html" class="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm rounded-sm transition-colors">Contact</a>
+      </div>
+      <button class="md:hidden text-white/70 hover:text-white" onclick="this.nextElementSibling.classList.toggle('hidden')">
+        <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+      </button>
+    </div>
+  </nav>
+
+        <!-- Header Section -->
+        <section class="relative pt-44 pb-24 bg-slate-900 text-white overflow-hidden" data-sd-id="2">
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-slate-800/50 diagonal-bg -z-10" data-sd-id="3"></div>
+            <div class="container mx-auto px-6 md:px-12 relative z-10" data-sd-id="4">
+                <div class="max-w-3xl" data-sd-id="5">
+                    <div class="flex items-center gap-3 mb-6" data-sd-id="6">
+                        <span class="h-px w-12 bg-orange-500" data-sd-id="7"></span>
+                        <span class="text-orange-500 font-archivo font-semibold tracking-widest uppercase text-sm" data-sd-id="8">Moștenirea Noastră</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-archivo font-extrabold tracking-tighter mb-8" data-sd-id="9">
+                        PORTFOLIO OF <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600 uppercase" data-sd-id="10">Construcții Iconice.</span>
+                    </h1>
+                    <p class="text-xl text-slate-400 leading-relaxed max-w-2xl" data-sd-id="11">
+                        De la inginerie structurală complexă la finisaje interioare rafinate, explorați diversitatea lucrărilor noastre din sectoarele comercial, rezidențial și industrial.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtering & Grid Section -->
+        <section class="py-12 md:py-24 container mx-auto px-6 md:px-12" data-sd-id="12">
+            <!-- Filter Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-8 mb-16 border-b border-slate-200 pb-8" data-sd-id="13">
+                <div class="flex flex-wrap gap-3" data-sd-id="14">
+                    <button class="filter-btn active px-6 py-2.5 rounded-full border border-slate-300 font-bold text-sm transition-all hover:border-orange-500" data-sd-id="15">TOATE PROIECTELE</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full border border-slate-300 font-bold text-sm transition-all hover:border-orange-500 hover:text-orange-600" data-sd-id="16">COMERCIAL</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full border border-slate-300 font-bold text-sm transition-all hover:border-orange-500 hover:text-orange-600" data-sd-id="17">REZIDENȚIAL</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full border border-slate-300 font-bold text-sm transition-all hover:border-orange-500 hover:text-orange-600" data-sd-id="18">RENOVARE</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full border border-slate-300 font-bold text-sm transition-all hover:border-orange-500 hover:text-orange-600" data-sd-id="19">INDUSTRIAL</button>
+                </div>
+                <div class="flex items-center gap-2 text-slate-500 font-archivo font-bold text-sm" data-sd-id="20">
+                    <span class="text-orange-500" data-sd-id="21">12</span> TOTAL PROIECTE
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-sd-id="22">
+                <!-- Project 1 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="23">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="The Prism Plaza" data-sd-id="24">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="25"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="26">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="27">Comercial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="28">The Prism Plaza</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="29">New York, NY • 2023</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="30">
+                            <a href="#project-details" id="project-link-1" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="31">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="32">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6199f7a009?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Harbor Ridge" data-sd-id="33">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="34"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="35">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="36">Rezidențial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="37">Harbor Ridge Estates</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="38">Seattle, WA • 2022</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="39">
+                            <a href="#project-details" id="project-link-2" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="40">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="41">
+                    <img src="https://images.unsplash.com/photo-159067486758e-61c819e8dd04?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Foundry Lofts" data-sd-id="42">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="43"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="44">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="45">Renovare</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="46">Foundry Lofts</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="47">Portland, OR • 2023</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="48">
+                            <a href="#project-details" id="project-link-3" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="49">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="50">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Vertex Industrial" data-sd-id="51">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="52"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="53">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="54">Industrial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="55">Vertex Distribution</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="56">Chicago, IL • 2021</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="57">
+                            <a href="#project-details" id="project-link-4" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="58">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="59">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Pacific Villa" data-sd-id="60">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="61"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="62">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="63">Rezidențial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="64">Pacific View Villa</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="65">Malibu, CA • 2024</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="66">
+                            <a href="#project-details" id="project-link-5" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="67">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="68">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Nexus Tech Lab" data-sd-id="69">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="70"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="71">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="72">Comercial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="73">Nexus Innovation Lab</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="74">Austin, TX • 2023</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="75">
+                            <a href="#project-details" id="project-link-6" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="76">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="77">
+                    <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Skyview Penthouse" data-sd-id="78">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="79"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="80">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="81">Renovare</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="82">Skyview Penthouse</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="83">Miami, FL • 2022</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="84">
+                            <a href="#project-details" id="project-link-7" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="85">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="86">
+                    <img src="https://images.unsplash.com/photo-1541976590-713941681591?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Industrial Complex" data-sd-id="87">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="88"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="89">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="90">Industrial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="91">Omni Logistics Center</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="92">Denver, CO • 2021</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="93">
+                            <a href="#project-details" id="project-link-8" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="94">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card relative group aspect-[4/5] overflow-hidden rounded-2xl bg-slate-200" data-sd-id="95">
+                    <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&amp;fit=crop&amp;q=80&amp;w=800" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Modern Office" data-sd-id="96">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60 group-hover:opacity-90 transition-opacity" data-sd-id="97"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-8 text-white transition-all duration-500 transform translate-y-4 group-hover:translate-y-0" data-sd-id="98">
+                        <span class="inline-block px-3 py-1 bg-orange-600 text-[10px] font-archivo font-black uppercase rounded mb-3" data-sd-id="99">Comercial</span>
+                        <h3 class="text-3xl font-archivo font-extrabold mb-1" data-sd-id="100">Apex Corporate Park</h3>
+                        <p class="text-slate-300 text-sm mb-6" data-sd-id="101">San Francisco, CA • 2024</p>
+                        <div class="opacity-0 group-hover:opacity-100 transition-opacity delay-100" data-sd-id="102">
+                            <a href="#project-details" id="project-link-9" class="inline-flex items-center gap-2 font-archivo font-bold text-orange-500 hover:text-white transition-colors" data-sd-id="103">
+                                EXPLOREAZĂ PROIECTUL <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination / Load More -->
+            <div class="mt-20 flex justify-center" data-sd-id="104">
+                <button class="group flex items-center gap-4 bg-slate-900 text-white px-10 py-5 font-archivo font-black uppercase text-sm tracking-widest hover:bg-orange-600 transition-all" data-sd-id="105">
+                    ÎNCARCĂ MAI MULTE PROIECTE 
+                    <iconify-icon icon="lucide:plus" class="group-hover:rotate-90 transition-transform"></iconify-icon>
+                </button>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-orange-600" data-sd-id="106">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="107">
+                <div class="bg-slate-900 p-12 md:p-20 rounded-[40px] flex flex-col md:flex-row items-center justify-between gap-12" data-sd-id="108">
+                    <div class="text-center md:text-left" data-sd-id="109">
+                        <h2 class="text-4xl md:text-6xl font-archivo font-extrabold text-white leading-none" data-sd-id="110">
+                            AI O VIZIUNE <br> PENTRU UN NOU SPAȚIU?
+                        </h2>
+                        <p class="text-slate-400 mt-6 text-lg max-w-md" data-sd-id="111">
+                            Hai să discutăm cum putem da viață urmatorului proiect de referință cu precizie și inovație.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-4" data-sd-id="112">
+                        <a href="https://draft-58c93a04-dccc-4a82-9fd5-e5f49a6b1932.preview.superdesign.dev" id="portfolio-cta-btn" class="px-12 py-5 bg-orange-500 hover:bg-orange-400 text-white font-archivo font-black text-xl text-center rounded-xl transition-all" data-sd-id="113">
+                            GET AN ESTIMATE
+                        </a>
+                        <a href="tel:8005550199" id="portfolio-cta-phone" class="flex items-center justify-center gap-3 text-white font-bold text-lg" data-sd-id="114">
+                            <iconify-icon icon="lucide:phone-call"></iconify-icon> (800) 555-0199
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Component -->
+        <footer class="bg-[#0F172A] border-t border-white/10 pt-16 pb-8" style="view-transition-name:main-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div>
+          <p class="font-archivo font-black text-white text-2xl mb-4">STRUCTURA</p>
+          <p class="text-white/50 text-sm leading-relaxed">Construim lumea de mâine cu precizie, integritate și decenii de expertiză.</p>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Servicii</p>
+          <div class="flex flex-col gap-2">
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Rezidențial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Comercial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Industrial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Renovare</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Companie</p>
+          <div class="flex flex-col gap-2">
+            <a href="about.html" class="text-white/60 hover:text-white text-sm transition-colors">Despre noi</a>
+            <a href="portfolio.html" class="text-white/60 hover:text-white text-sm transition-colors">Portofoliu</a>
+            <a href="contact.html" class="text-white/60 hover:text-white text-sm transition-colors">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Conectează-te</p>
+          <div class="flex gap-4">
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:instagram" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:linkedin" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:twitter" width="20"></iconify-icon></a>
+          </div>
+          <a href="mailto:info@structura.build" class="text-white/50 hover:text-white text-sm mt-4 block transition-colors">info@structura.build</a>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-white/30 text-xs">&copy; 2025 Structura. Toate drepturile rezervate.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Confidențialitate</a>
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Termeni</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    </div>
+</body></html>

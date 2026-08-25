@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="ro"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviciile Noastre | STRUCTURA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+        :root {
+            --navy: #0F172A;
+            --accent-orange: #F97316;
+            --light-bg: #F8FAFC;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .font-archivo {
+            font-family: 'Archivo', sans-serif;
+        }
+
+        .service-tab.active {
+            background-color: var(--accent-orange);
+            color: white;
+            border-color: var(--accent-orange);
+        }
+
+        .service-content {
+            display: none;
+        }
+
+        .service-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header-line {
+            height: 1px;
+            background: #000;
+            width: 0%;
+            animation: expandLine 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes expandLine {
+            to { width: 100%; }
+        }
+
+        .fade-up-hero {
+            opacity: 0;
+            transform: translateY(80px);
+            animation: fadeUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen bg-slate-50 text-slate-900 overflow-x-hidden" data-sd-id="1">
+        <!-- Shared Navigation -->
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0F172A]/95 backdrop-blur-sm border-b border-white/10" style="view-transition-name:main-nav">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="font-archivo font-black text-white text-xl tracking-tight">STRUCTURA</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="text-white/70 hover:text-white text-sm transition-colors">Acasă</a>
+          <a href="portfolio.html" class="text-white/70 hover:text-white text-sm transition-colors">Portofoliu</a>
+          <a href="services.html" class="text-orange-500 font-bold text-sm">Servicii</a>
+          <a href="about.html" class="text-white/70 hover:text-white text-sm transition-colors">Despre noi</a>
+          <a href="contact.html" class="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm rounded-sm transition-colors">Contact</a>
+      </div>
+      <button class="md:hidden text-white/70 hover:text-white" onclick="this.nextElementSibling.classList.toggle('hidden')">
+        <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+      </button>
+    </div>
+  </nav>
+
+        <!-- Enhanced Hero Section -->
+        <header class="relative pt-40 pb-20 bg-white border-b border-slate-200" data-sd-id="2">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="3">
+                <div class="max-w-4xl" data-sd-id="4">
+                    <div class="header-line mb-8" data-sd-id="5"></div>
+                    <span class="text-orange-600 font-bold uppercase tracking-[0.2em] text-xs mb-4 block" data-sd-id="6">Capacitățile Noastre</span>
+                    <h1 class="text-6xl md:text-8xl font-archivo font-extrabold leading-[0.9] tracking-tighter mb-8" data-sd-id="7">
+                        SOLUȚII VERSATILE <br>
+                        <span class="text-slate-400" data-sd-id="8">PENTRU CONSTRUCȚII COMPLEXE</span>
+                    </h1>
+                    <div class="fade-up-hero" data-sd-id="9">
+                        <p class="text-xl text-slate-600 max-w-2xl leading-relaxed" data-sd-id="10">
+                            Integrăm măiestria tehnică cu managementul vizionar pentru a livra infrastructură care rezistă testului timpului.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Interactive Services Tabbed Interface -->
+        <section class="py-24" data-sd-id="11">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="12">
+                <!-- Tab Navigation -->
+                <div class="flex flex-wrap gap-2 mb-16 border-b border-slate-200 pb-8" data-sd-id="13">
+                    <button class="service-tab active px-6 py-3 rounded-full border border-slate-300 font-archivo font-bold text-sm uppercase tracking-wider transition-all" onclick="switchService('commercial')" data-sd-id="14">
+                        Commercial
+                    </button>
+                    <button class="service-tab px-6 py-3 rounded-full border border-slate-300 font-archivo font-bold text-sm uppercase tracking-wider transition-all" onclick="switchService('residential')" data-sd-id="15">
+                        Residential
+                    </button>
+                    <button class="service-tab px-6 py-3 rounded-full border border-slate-300 font-archivo font-bold text-sm uppercase tracking-wider transition-all" onclick="switchService('design-build')" data-sd-id="16">
+                        Design-Build
+                    </button>
+                    <button class="service-tab px-6 py-3 rounded-full border border-slate-300 font-archivo font-bold text-sm uppercase tracking-wider transition-all" onclick="switchService('infrastructure')" data-sd-id="17">
+                        Infrastructure
+                    </button>
+                </div>
+
+                <!-- Tab Content: Commercial -->
+                <div id="commercial" class="service-content active" data-sd-id="18">
+                    <div class="grid lg:grid-cols-2 gap-20 items-center" data-sd-id="19">
+                        <div class="space-y-8" data-sd-id="20">
+                            <div class="flex items-center gap-4" data-sd-id="21">
+                                <div class="w-16 h-16 bg-slate-900 text-white rounded-2xl flex items-center justify-center" data-sd-id="22">
+                                    <iconify-icon icon="lucide:building-2" class="text-3xl"></iconify-icon>
+                                </div>
+                                <h2 class="text-4xl font-archivo font-extrabold" data-sd-id="23">Construcții Comerciale</h2>
+                            </div>
+                            <p class="text-lg text-slate-600 leading-relaxed" data-sd-id="24">
+                                Suntem specializați în spații comerciale de înaltă performanță, de la sedii centrale și centre comerciale de lux până la complexe hoteliere avansate. Abordarea noastră echilibrează ambiția arhitecturală cu un control riguros al costurilor și standarde de siguranță.
+                            </p>
+                            <ul class="grid grid-cols-2 gap-4" data-sd-id="25">
+                                <li class="flex items-center gap-2 text-slate-700 font-medium" data-sd-id="26">
+                                    <iconify-icon icon="lucide:check-circle" class="text-orange-500"></iconify-icon> Construcții Înalte
+                                </li>
+                                <li class="flex items-center gap-2 text-slate-700 font-medium" data-sd-id="27">
+                                    <iconify-icon icon="lucide:check-circle" class="text-orange-500"></iconify-icon> Amenajări Spații Închiriate
+                                </li>
+                                <li class="flex items-center gap-2 text-slate-700 font-medium" data-sd-id="28">
+                                    <iconify-icon icon="lucide:check-circle" class="text-orange-500"></iconify-icon> LEED &amp; Sustenabilitate
+                                </li>
+                                <li class="flex items-center gap-2 text-slate-700 font-medium" data-sd-id="29">
+                                    <iconify-icon icon="lucide:check-circle" class="text-orange-500"></iconify-icon> Consolidare Seismică Complexă
+                                </li>
+                            </ul>
+                            <div class="pt-8" data-sd-id="30">
+                                <a href="https://draft-58c93a04-dccc-4a82-9fd5-e5f49a6b1932.preview.superdesign.dev" id="cta-commercial" class="inline-flex items-center gap-3 px-8 py-4 bg-orange-600 text-white font-archivo font-bold rounded-sm hover:bg-orange-700 transition-all group" data-sd-id="31">
+                                    SOLICITĂ O ESTIMARE COMERCIALĂ
+                                    <iconify-icon icon="lucide:arrow-right" class="group-hover:translate-x-1 transition-transform"></iconify-icon>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="relative" data-sd-id="32">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&amp;fit=crop&amp;q=80&amp;w=1200" class="w-full aspect-[4/5] object-cover rounded-3xl shadow-2xl" alt="Commercial building" data-sd-id="33">
+                            <div class="absolute -bottom-8 -left-8 bg-white p-8 rounded-2xl shadow-xl max-w-xs border border-slate-100" data-sd-id="34">
+                                <p class="text-orange-600 font-bold text-xs uppercase mb-2" data-sd-id="35">Exemplu Reprezentativ</p>
+                                <h4 class="text-xl font-bold font-archivo" data-sd-id="36">The Prism Plaza</h4>
+                                <p class="text-sm text-slate-500 mt-2" data-sd-id="37">Turn de birouri de 32.500 mp livrat cu 2 luni înainte de termen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab Content: Residential (Skeleton for flow) -->
+                <div id="residential" class="service-content" data-sd-id="38">
+                    <div class="grid lg:grid-cols-2 gap-20 items-center" data-sd-id="39">
+                        <div class="space-y-8" data-sd-id="40">
+                            <h2 class="text-4xl font-archivo font-extrabold" data-sd-id="41">Rezidențial Personalizat</h2>
+                            <p class="text-lg text-slate-600 leading-relaxed" data-sd-id="42">
+                                Ansambluri rezidențiale multifamiliale de lux și proprietăți personalizate care redefinesc locuirea premium. Îmbinăm meșteșugul artizanal cu tehnologia smart home modernă.
+                            </p>
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6199f7a009?auto=format&amp;fit=crop&amp;q=80&amp;w=1200" class="w-full aspect-video object-cover rounded-3xl shadow-xl" alt="Residential estate" data-sd-id="43">
+                        </div>
+                        <div class="bg-slate-900 text-white p-12 rounded-3xl" data-sd-id="44">
+                            <h3 class="text-2xl font-archivo font-bold mb-6" data-sd-id="45">Expertiza Noastră</h3>
+                            <div class="space-y-6" data-sd-id="46">
+                                <div class="flex gap-4" data-sd-id="47">
+                                    <div class="text-orange-500 text-3xl" data-sd-id="48"><iconify-icon icon="lucide:award"></iconify-icon></div>
+                                    <div data-sd-id="49">
+                                        <h4 class="font-bold" data-sd-id="50">Design Premiat</h4>
+                                        <p class="text-slate-400 text-sm" data-sd-id="51">Câștigătorul Premiului pentru Excelență Arhitecturală 2023 pentru Locuire Urbană.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4" data-sd-id="52">
+                                    <div class="text-orange-500 text-3xl" data-sd-id="53"><iconify-icon icon="lucide:shield-check"></iconify-icon></div>
+                                    <div data-sd-id="54">
+                                        <h4 class="font-bold" data-sd-id="55">Inginerie de Precizie</h4>
+                                        <p class="text-slate-400 text-sm" data-sd-id="56">Fiecare îmbinare structurală și finisaj verificat de constructori experți.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infrastructure / Other tabs omitted for brevity but logic is set -->
+            </div>
+        </section>
+
+        <!-- Service Comparison Table -->
+        <section class="py-24 bg-slate-900 text-white overflow-hidden" data-sd-id="57">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="58">
+                <div class="text-center max-w-3xl mx-auto mb-20" data-sd-id="59">
+                    <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mb-6" data-sd-id="60">GRILA DE EXPERTIZĂ TEHNICĂ</h2>
+                    <p class="text-slate-400" data-sd-id="61">Capacitățile noastre se adaptează la ambițiile proiectului dvs. Menținem o rețea de nivel unu de specialiști pentru fiecare sector.</p>
+                </div>
+                <div class="overflow-x-auto" data-sd-id="62">
+                    <table class="w-full text-left border-collapse" data-sd-id="63">
+                        <thead data-sd-id="64">
+                            <tr class="border-b border-white/10" data-sd-id="65">
+                                <th class="py-8 px-6 font-archivo text-slate-400 uppercase text-xs tracking-widest" data-sd-id="66">Categorie</th>
+                                <th class="py-8 px-6 font-archivo text-slate-400 uppercase text-xs tracking-widest" data-sd-id="67">Suport Nivel 1</th>
+                                <th class="py-8 px-6 font-archivo text-slate-400 uppercase text-xs tracking-widest" data-sd-id="68">Scară</th>
+                                <th class="py-8 px-6 font-archivo text-slate-400 uppercase text-xs tracking-widest" data-sd-id="69">Durată</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-white/5" data-sd-id="70">
+                            <tr data-sd-id="71">
+                                <td class="py-8 px-6 font-bold text-lg" data-sd-id="72">Turnuri Comerciale</td>
+                                <td class="py-8 px-6 text-orange-500" data-sd-id="73">Intern + Parteneri</td>
+                                <td class="py-8 px-6" data-sd-id="74">Până la 80 de Etaje</td>
+                                <td class="py-8 px-6 text-slate-400" data-sd-id="75">18-36 Luni</td>
+                            </tr>
+                            <tr data-sd-id="76">
+                                <td class="py-8 px-6 font-bold text-lg" data-sd-id="77">Complexe Comerciale</td>
+                                <td class="py-8 px-6 text-orange-500" data-sd-id="78">Intern</td>
+                                <td class="py-8 px-6" data-sd-id="79">Până la 46.500 mp</td>
+                                <td class="py-8 px-6 text-slate-400" data-sd-id="80">12-24 Luni</td>
+                            </tr>
+                            <tr data-sd-id="81">
+                                <td class="py-8 px-6 font-bold text-lg" data-sd-id="82">Infrastructură Urbană</td>
+                                <td class="py-8 px-6 text-orange-500" data-sd-id="83">Echipe Specializate</td>
+                                <td class="py-8 px-6" data-sd-id="84">Lucrări Publice</td>
+                                <td class="py-8 px-6 text-slate-400" data-sd-id="85">Variabilă</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Form Section -->
+        <section class="py-24 bg-white" data-sd-id="86">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="87">
+                <div class="grid lg:grid-cols-2 gap-20" data-sd-id="88">
+                    <div data-sd-id="89">
+                        <h2 class="text-4xl font-archivo font-extrabold mb-8" data-sd-id="90">GATA SĂ DISCUTĂM <br> URMĂTOAREA CONSTRUCȚIE?</h2>
+                        <p class="text-slate-600 mb-12" data-sd-id="91">
+                            Consultanții noștri de inginerie sunt disponibili pentru un studiu de fezabilitate preliminar și estimare bugetară. Hai să construim ceva extraordinar împreună.
+                        </p>
+                        <div class="space-y-6" data-sd-id="92">
+                            <div class="flex items-center gap-4" data-sd-id="93">
+                                <div class="w-12 h-12 rounded-full border border-slate-200 flex items-center justify-center text-orange-600" data-sd-id="94">
+                                    <iconify-icon icon="lucide:mail"></iconify-icon>
+                                </div>
+                                <div data-sd-id="95">
+                                    <p class="text-xs text-slate-400 uppercase" data-sd-id="96">Contact Direct</p>
+                                    <a href="mailto:projects@structura.build" class="font-bold" data-sd-id="97">projects@structura.build</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4" data-sd-id="98">
+                                <div class="w-12 h-12 rounded-full border border-slate-200 flex items-center justify-center text-orange-600" data-sd-id="99">
+                                    <iconify-icon icon="lucide:phone"></iconify-icon>
+                                </div>
+                                <div data-sd-id="100">
+                                    <p class="text-xs text-slate-400 uppercase" data-sd-id="101">Număr Gratuit</p>
+                                    <a href="tel:8005550199" class="font-bold" data-sd-id="102">(800) 555-0199</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-10 rounded-3xl" data-sd-id="103">
+                        <form class="grid grid-cols-1 md:grid-cols-2 gap-6" data-sd-id="104">
+                            <div class="md:col-span-2" data-sd-id="105">
+                                <label class="block text-xs font-bold uppercase mb-2" data-sd-id="106">Numele Proiectului</label>
+                                <input type="text" placeholder="ex. Zenith Heights" class="w-full px-4 py-3 border border-slate-200 rounded focus:border-orange-500 outline-none" data-sd-id="107">
+                            </div>
+                            <div data-sd-id="108">
+                                <label class="block text-xs font-bold uppercase mb-2" data-sd-id="109">Serviciu Necesar</label>
+                                <select class="w-full px-4 py-3 border border-slate-200 rounded outline-none" data-sd-id="110">
+                                    <option data-sd-id="111">Comercial</option>
+                                    <option data-sd-id="112">Rezidențial</option>
+                                    <option data-sd-id="113">Proiectare-Construcție</option>
+                                    <option data-sd-id="114">Renovare</option>
+                                </select>
+                            </div>
+                            <div data-sd-id="115">
+                                <label class="block text-xs font-bold uppercase mb-2" data-sd-id="116">Interval Bugetar</label>
+                                <input type="text" placeholder="$1M - $5M" class="w-full px-4 py-3 border border-slate-200 rounded outline-none" data-sd-id="117">
+                            </div>
+                            <div class="md:col-span-2" data-sd-id="118">
+                                <label class="block text-xs font-bold uppercase mb-2" data-sd-id="119">Mesaj</label>
+                                <textarea rows="4" class="w-full px-4 py-3 border border-slate-200 rounded outline-none" placeholder="Descrieți obiectivele proiectului dvs..." data-sd-id="120"></textarea>
+                            </div>
+                            <div class="md:col-span-2" data-sd-id="121">
+                                <button type="submit" class="w-full py-4 bg-orange-600 text-white font-bold rounded uppercase tracking-widest hover:bg-orange-700 transition-all" data-sd-id="122">
+                                    TRIMITE SOLICITAREA
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shared Footer -->
+        <footer class="bg-[#0F172A] border-t border-white/10 pt-16 pb-8" style="view-transition-name:main-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div>
+          <p class="font-archivo font-black text-white text-2xl mb-4">STRUCTURA</p>
+          <p class="text-white/50 text-sm leading-relaxed">Construim lumea de mâine cu precizie, integritate și decenii de expertiză.</p>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Servicii</p>
+          <div class="flex flex-col gap-2">
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Rezidențial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Comercial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Industrial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Renovare</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Companie</p>
+          <div class="flex flex-col gap-2">
+            <a href="about.html" class="text-white/60 hover:text-white text-sm transition-colors">Despre noi</a>
+            <a href="portfolio.html" class="text-white/60 hover:text-white text-sm transition-colors">Portofoliu</a>
+            <a href="contact.html" class="text-white/60 hover:text-white text-sm transition-colors">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Conectează-te</p>
+          <div class="flex gap-4">
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:instagram" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:linkedin" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:twitter" width="20"></iconify-icon></a>
+          </div>
+          <a href="mailto:info@structura.build" class="text-white/50 hover:text-white text-sm mt-4 block transition-colors">info@structura.build</a>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-white/30 text-xs">&copy; 2025 Structura. Toate drepturile rezervate.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Confidențialitate</a>
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Termeni</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    </div>
+
+    <script>
+        function switchService(serviceId) {
+            // Update buttons
+            document.querySelectorAll('.service-tab').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.innerText.toLowerCase().includes(serviceId.replace('-', ' '))) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Update content
+            document.querySelectorAll('.service-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById(serviceId).classList.add('active');
+        }
+    </script>
+
+</body></html>

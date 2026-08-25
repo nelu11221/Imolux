@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="ro"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRUCTURA | Procesul Nostru de Construcție</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Space+Grotesk:wght@300;400;500;700&display=swap');
+
+        :root {
+            --navy: #0F172A;
+            --accent-orange: #F97316;
+            --light-bg: #F8FAFC;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #F8FAFC;
+        }
+
+        .font-archivo {
+            font-family: 'Archivo', sans-serif;
+        }
+
+        .phase-number {
+            -webkit-text-stroke: 1px rgba(249, 115, 22, 0.3);
+            color: transparent;
+        }
+
+        .timeline-line {
+            background: linear-gradient(to bottom, #F97316 0%, #0F172A 100%);
+        }
+
+        .clip-slant {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+
+        .sticky-progress {
+            position: sticky;
+            top: 120px;
+        }
+
+        @keyframes line-expand {
+            from { width: 0%; }
+            to { width: 100%; }
+        }
+
+        .animate-line {
+            animation: line-expand 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes fade-up {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .animate-fade-up {
+            animation: fade-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen" data-sd-id="1">
+        <!-- Shared Navigation -->
+        <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0F172A]/95 backdrop-blur-sm border-b border-white/10" style="view-transition-name:main-nav">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="font-archivo font-black text-white text-xl tracking-tight">STRUCTURA</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" class="text-white/70 hover:text-white text-sm transition-colors">Acasă</a>
+          <a href="portfolio.html" class="text-white/70 hover:text-white text-sm transition-colors">Portofoliu</a>
+          <a href="services.html" class="text-white/70 hover:text-white text-sm transition-colors">Servicii</a>
+          <a href="about.html" class="text-orange-500 font-bold text-sm">Despre noi</a>
+          <a href="contact.html" class="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white font-bold text-sm rounded-sm transition-colors">Contact</a>
+      </div>
+      <button class="md:hidden text-white/70 hover:text-white" onclick="this.nextElementSibling.classList.toggle('hidden')">
+        <iconify-icon icon="lucide:menu" width="24"></iconify-icon>
+      </button>
+    </div>
+  </nav>
+
+        <!-- Hero Section -->
+        <section class="relative pt-40 pb-24 bg-slate-900 text-white overflow-hidden" data-sd-id="2">
+            <div class="container mx-auto px-6 md:px-12 relative z-10" data-sd-id="3">
+                <div class="max-w-4xl" data-sd-id="4">
+                    <div class="w-full h-px bg-white/20 mb-8" data-sd-id="5">
+                        <div class="h-full bg-orange-500 animate-line" style="width: 0%" data-sd-id="6"></div>
+                    </div>
+                    <span class="text-orange-500 font-archivo font-semibold tracking-widest uppercase text-sm block mb-4 animate-fade-up opacity-0" data-sd-id="7">Metodologia Structura</span>
+                    <h1 class="text-6xl md:text-8xl font-archivo font-extrabold leading-[0.95] tracking-tighter mb-8 animate-fade-up opacity-0" style="animation-delay: 0.2s" data-sd-id="8">
+                        DE LA CONCEPT <br> LA <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600" data-sd-id="9">CONSTRUCȚIE.</span>
+                    </h1>
+                    <p class="text-xl text-slate-400 max-w-2xl leading-relaxed animate-fade-up opacity-0" style="animation-delay: 0.4s" data-sd-id="10">
+                        O călătorie transparentă, bazată pe date, în 6 faze, concepută pentru a asigura precizie absolută, siguranță și integritate arhitecturală la fiecare metru pătrat.
+                    </p>
+                </div>
+            </div>
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-orange-500/5 blur-[120px] -z-0" data-sd-id="11"></div>
+        </section>
+
+        <!-- Timeline Overview -->
+        <section class="py-24 bg-white" data-sd-id="12">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="13">
+                <div class="grid lg:grid-cols-6 gap-4" data-sd-id="14">
+                    <div class="text-center group cursor-pointer" data-sd-id="15">
+                        <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white mx-auto mb-4 font-bold shadow-lg shadow-orange-500/20" data-sd-id="16">1</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="17">Descoperire</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-sd-id="18">
+                        <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 mx-auto mb-4 font-bold" data-sd-id="19">2</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="20">Planificare</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-sd-id="21">
+                        <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 mx-auto mb-4 font-bold" data-sd-id="22">3</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="23">Pre-con.</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-sd-id="24">
+                        <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 mx-auto mb-4 font-bold" data-sd-id="25">4</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="26">Activ</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-sd-id="27">
+                        <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 mx-auto mb-4 font-bold" data-sd-id="28">5</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="29">Calitate</p>
+                    </div>
+                    <div class="text-center group cursor-pointer" data-sd-id="30">
+                        <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 mx-auto mb-4 font-bold" data-sd-id="31">6</div>
+                        <p class="font-archivo font-bold text-xs uppercase tracking-tighter text-slate-400 group-hover:text-orange-600 transition-colors" data-sd-id="32">Finalizare</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Phases Content -->
+        <section class="py-24 relative overflow-hidden" data-sd-id="33">
+            <!-- Vertical Timeline Line -->
+            <div class="absolute left-1/2 top-0 bottom-0 w-px bg-slate-200 hidden lg:block -translate-x-1/2 z-0" data-sd-id="34"></div>
+
+            <div class="container mx-auto px-6 md:px-12 relative z-10 space-y-40" data-sd-id="35">
+                
+                <!-- Phase 1: Discovery -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center" id="phase-discovery" data-sd-id="36">
+                    <div class="relative" data-sd-id="37">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -left-10 opacity-30" data-sd-id="38">01</span>
+                        <div class="relative z-10" data-sd-id="39">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="40">Faza 01 • 2-3 Săptămâni</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="41">DESCOPERIRE &amp; VIZIUNE</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="42">
+                                Fiecare construcție iconică începe cu o conversație. În această fază inițială, analizăm în profunzime obiectivele dvs., fezabilitatea amplasamentului și parametrii bugetari pentru a stabili o fundație solidă a proiectului.
+                            </p>
+                            <ul class="space-y-4" data-sd-id="43">
+                                <li class="flex items-center gap-3 font-bold text-slate-800" data-sd-id="44">
+                                    <iconify-icon icon="lucide:check-circle-2" class="text-orange-500 text-xl"></iconify-icon>
+                                    Livrabil: Raport de Fezabilitate
+                                </li>
+                                <li class="flex items-center gap-3 font-bold text-slate-800" data-sd-id="45">
+                                    <iconify-icon icon="lucide:check-circle-2" class="text-orange-500 text-xl"></iconify-icon>
+                                    Livrabil: Proiecție Inițială a Costurilor
+                                </li>
+                                <li class="flex items-center gap-3 font-bold text-slate-800" data-sd-id="46">
+                                    <iconify-icon icon="lucide:check-circle-2" class="text-orange-500 text-xl"></iconify-icon>
+                                    Livrabil: Carta Proiectului
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-2xl" data-sd-id="47">
+                        <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Architectural discovery phase" class="w-full h-[500px] object-cover" data-sd-id="48">
+                    </div>
+                </div>
+
+                <!-- Phase 2: Planning -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center flex-row-reverse" id="phase-planning" data-sd-id="49">
+                    <div class="lg:order-2 relative" data-sd-id="50">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -right-10 opacity-30" data-sd-id="51">02</span>
+                        <div class="relative z-10" data-sd-id="52">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="53">Faza 02 • 4-8 Săptămâni</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="54">PROIECTARE &amp; PLANIFICARE</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="55">
+                                Colaborăm cu arhitecți și ingineri de top pentru a transpune viziunea în planuri de execuție. Aceasta implică analiză structurală riguroasă și rafinament estetic pentru a garanta că realizarea este atât frumoasă, cât și rezistentă.
+                            </p>
+                            <div class="bg-slate-100 p-6 rounded-2xl italic text-slate-500 border-l-4 border-orange-500" data-sd-id="56">
+                                "Faza de planificare a identificat trei blocaje structurale potențiale care ne-au economisit 200.000 $ în întreținere viitoare."
+                                <span class="block mt-2 font-bold not-italic text-slate-900" data-sd-id="57">— Marcus T., Urban Dev Corp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 rounded-3xl overflow-hidden shadow-2xl" data-sd-id="58">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Engineering planning" class="w-full h-[500px] object-cover" data-sd-id="59">
+                    </div>
+                </div>
+
+                <!-- Phase 3: Pre-construction -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center" id="phase-precon" data-sd-id="60">
+                    <div class="relative" data-sd-id="61">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -left-10 opacity-30" data-sd-id="62">03</span>
+                        <div class="relative z-10" data-sd-id="63">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="64">Faza 03 • 3-5 Săptămâni</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="65">PRE-CONSTRUCȚIE</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="66">
+                                Înainte de a da startul lucrărilor, gestionăm obținerea tuturor autorizațiilor, achiziția de materiale și mobilizarea subcontractorilor. Nu lăsăm nimic la voia întâmplării, asigurând lanțul de aprovizionare și logistica.
+                            </p>
+                            <div class="flex flex-wrap gap-4" data-sd-id="67">
+                                <div class="px-4 py-2 bg-slate-100 rounded text-xs font-bold uppercase" data-sd-id="68">Autorizații</div>
+                                <div class="px-4 py-2 bg-slate-100 rounded text-xs font-bold uppercase" data-sd-id="69">Sub-Contractare</div>
+                                <div class="px-4 py-2 bg-slate-100 rounded text-xs font-bold uppercase" data-sd-id="70">Protocoale de Siguranță</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-2xl" data-sd-id="71">
+                        <img src="https://images.unsplash.com/photo-1541976590-713941fbc1f6?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Material procurement" class="w-full h-[500px] object-cover" data-sd-id="72">
+                    </div>
+                </div>
+
+                <!-- Phase 4: Active Construction -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center" id="phase-active" data-sd-id="73">
+                    <div class="lg:order-2 relative" data-sd-id="74">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -right-10 opacity-30" data-sd-id="75">04</span>
+                        <div class="relative z-10" data-sd-id="76">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="77">Faza 04 • Multi-Lună</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="78">CONSTRUCȚIE ACTIVĂ</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="79">
+                                Precizie în acțiune. Managerii noștri de șantier supraveghează fiecare meserie, asigurând că proiectul respectă cu strictețe codurile de siguranță, specificațiile de proiectare și termenele stabilite.
+                            </p>
+                            <div class="grid grid-cols-2 gap-4" data-sd-id="80">
+                                <div class="p-4 border border-slate-200 rounded-xl" data-sd-id="81">
+                                    <iconify-icon icon="lucide:video" class="text-orange-500 text-2xl mb-2"></iconify-icon>
+                                    <p class="text-sm font-bold" data-sd-id="82">Acces Live Feed</p>
+                                </div>
+                                <div class="p-4 border border-slate-200 rounded-xl" data-sd-id="83">
+                                    <iconify-icon icon="lucide:calendar" class="text-orange-500 text-2xl mb-2"></iconify-icon>
+                                    <p class="text-sm font-bold" data-sd-id="84">Jurnale Zilnice</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 rounded-3xl overflow-hidden shadow-2xl relative group" data-sd-id="85">
+                        <img src="https://images.unsplash.com/photo-1517089596392-db9a5e93a6f7?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Site construction activity" class="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700" data-sd-id="86">
+                        <div class="absolute inset-0 bg-slate-900/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" data-sd-id="87">
+                             <button class="w-20 h-20 bg-orange-500 rounded-full text-white flex items-center justify-center text-3xl" data-sd-id="88"><iconify-icon icon="lucide:play"></iconify-icon></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 5: Quality Control -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center" id="phase-quality" data-sd-id="89">
+                    <div class="relative" data-sd-id="90">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -left-10 opacity-30" data-sd-id="91">05</span>
+                        <div class="relative z-10" data-sd-id="92">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="93">Faza 05 • 2-4 Săptămâni</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="94">ASIGURAREA CALITĂȚII</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="95">
+                                Nu construim doar; validăm. Echipa noastră internă de asigurare a calității efectuează inspecții exhaustive, acoperind totul de la teste de sarcină structurală până la finisaje interioare fine.
+                            </p>
+                            <div class="flex items-center gap-4" data-sd-id="96">
+                                <div class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center font-bold" data-sd-id="97">QC</div>
+                                <p class="text-slate-600 font-medium" data-sd-id="98">Implementarea Politicii Zero-Defecte 100% la fiecare predare.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-2xl" data-sd-id="99">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Quality control testing" class="w-full h-[500px] object-cover" data-sd-id="100">
+                    </div>
+                </div>
+
+                <!-- Phase 6: Completion -->
+                <div class="grid lg:grid-cols-2 gap-20 items-center" id="phase-completion" data-sd-id="101">
+                    <div class="lg:order-2 relative" data-sd-id="102">
+                        <span class="phase-number text-[120px] font-archivo font-black absolute -top-20 -right-10 opacity-30" data-sd-id="103">06</span>
+                        <div class="relative z-10" data-sd-id="104">
+                            <span class="text-orange-600 font-bold uppercase tracking-widest text-xs" data-sd-id="105">Faza 06 • Predare</span>
+                            <h2 class="text-4xl md:text-5xl font-archivo font-extrabold mt-4 mb-6" data-sd-id="106">FINALIZAREA PROIECTULUI</h2>
+                            <p class="text-slate-600 text-lg leading-relaxed mb-8" data-sd-id="107">
+                                Inspecția finală și predarea cheilor. Furnizăm o bibliotecă digitală completă cu toate documentele proiectului, garanțiile și manualele de întreținere pentru confortul dvs.
+                            </p>
+                            <a href="https://draft-58c93a04-dccc-4a82-9fd5-e5f49a6b1932.preview.superdesign.dev" id="start-project-link" class="inline-flex items-center gap-3 px-8 py-4 bg-orange-600 text-white font-bold rounded-lg hover:bg-orange-700 transition-all" data-sd-id="108">
+                                ÎNCEPE CĂLĂTORIA TA <iconify-icon icon="lucide:arrow-right"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:order-1 rounded-3xl overflow-hidden shadow-2xl" data-sd-id="109">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Finished construction project" class="w-full h-[500px] object-cover" data-sd-id="110">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call to Action Banner -->
+        <section class="py-20" data-sd-id="111">
+            <div class="container mx-auto px-6 md:px-12" data-sd-id="112">
+                <div class="bg-slate-900 rounded-[40px] p-12 md:p-20 relative overflow-hidden" data-sd-id="113">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-orange-500/20 blur-[100px]" data-sd-id="114"></div>
+                    <div class="relative z-10 max-w-3xl" data-sd-id="115">
+                        <h2 class="text-4xl md:text-6xl font-archivo font-extrabold text-white leading-tight mb-8" data-sd-id="116">
+                            CONSTRUIEȘTI CEVA <br> EXTRAORDINAR?
+                        </h2>
+                        <div class="flex flex-wrap gap-6" data-sd-id="117">
+                            <a href="https://draft-58c93a04-dccc-4a82-9fd5-e5f49a6b1932.preview.superdesign.dev" id="cta-estimate" class="px-10 py-5 bg-orange-600 hover:bg-orange-700 text-white font-archivo font-black text-lg rounded-xl transition-all" data-sd-id="118">
+                                GET AN ESTIMATE
+                            </a>
+                            <a href="portfolio.html" id="cta-portfolio" class="px-10 py-5 border border-white/20 hover:border-white text-white font-bold text-lg rounded-xl transition-all" data-sd-id="119">
+                                VIEW PORTFOLIO
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shared Footer -->
+        <footer class="bg-[#0F172A] border-t border-white/10 pt-16 pb-8" style="view-transition-name:main-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div>
+          <p class="font-archivo font-black text-white text-2xl mb-4">STRUCTURA</p>
+          <p class="text-white/50 text-sm leading-relaxed">Construim lumea de mâine cu precizie, integritate și decenii de expertiză.</p>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Servicii</p>
+          <div class="flex flex-col gap-2">
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Rezidențial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Comercial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Industrial</a>
+            <a href="services.html" class="text-white/60 hover:text-white text-sm transition-colors">Renovare</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Companie</p>
+          <div class="flex flex-col gap-2">
+            <a href="about.html" class="text-white/60 hover:text-white text-sm transition-colors">Despre noi</a>
+            <a href="portfolio.html" class="text-white/60 hover:text-white text-sm transition-colors">Portofoliu</a>
+            <a href="contact.html" class="text-white/60 hover:text-white text-sm transition-colors">Contact</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-white/30 text-xs font-bold uppercase tracking-widest mb-4">Conectează-te</p>
+          <div class="flex gap-4">
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:instagram" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:linkedin" width="20"></iconify-icon></a>
+            <a href="#" class="text-white/50 hover:text-orange-500 transition-colors"><iconify-icon icon="lucide:twitter" width="20"></iconify-icon></a>
+          </div>
+          <a href="mailto:info@structura.build" class="text-white/50 hover:text-white text-sm mt-4 block transition-colors">info@structura.build</a>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-white/30 text-xs">&copy; 2025 Structura. Toate drepturile rezervate.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Confidențialitate</a>
+          <a href="#" class="text-white/30 hover:text-white text-xs transition-colors">Termeni</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    </div>
+
+</body></html>
